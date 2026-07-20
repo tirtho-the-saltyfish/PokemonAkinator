@@ -1,0 +1,46 @@
+[
+  {
+    "name": "Bulbasaur",
+    "type": ["Grass","Poison"],
+    "legendary": false,
+    "evolution_stage": "Basic",
+    "color": "Green"
+  },
+
+  {
+    "name": "Ivysaur",
+    "type": ["Grass","Poison"],
+    "legendary": false,
+    "evolution_stage": "Stage1",
+    "color": "Green"
+  },
+  {
+    "name": "Venusaur",
+    "type": ["Grass","Poison"],
+    "legendary": false,
+    "evolution_stage": "Stage2",
+    "color": "Green"
+  },
+
+  {
+    "name": "Charmander",
+    "type": ["Fire"],
+    "legendary": false,
+    "evolution_stage": "Basic",
+    "color": "Red"
+  },
+  {
+    "name": "Charmeleon",
+    "type": ["Fire"],
+    "legendary": false,
+    "evolution_stage": "Stage1",
+    "color": "Red"
+  },
+  {"name": "Charizard",
+    "type": ["Fire","Flying"],
+    "legendary": false,
+    "evolution_stage": "Stage2",
+    "color": "Red"
+  }
+
+]
